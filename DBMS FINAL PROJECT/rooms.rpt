@@ -1,0 +1,57 @@
+﻿room_id     room_number room_type            is_occupied
+----------- ----------- -------------------- -----------
+1           R101        General              0
+2           R102        General              1
+3           R103        General              0
+4           R104        General              0
+5           R105        General              1
+6           R106        General              0
+7           R107        General              1
+8           R108        General              0
+9           R109        General              0
+10          R110        General              1
+11          P201        Private              0
+12          P202        Private              0
+13          P203        Private              1
+14          P204        Private              0
+15          P205        Private              1
+16          P206        Private              0
+17          P207        Private              0
+18          P208        Private              1
+19          P209        Private              0
+20          P210        Private              0
+21          I301        ICU                  1
+22          I302        ICU                  1
+23          I303        ICU                  0
+24          I304        ICU                  0
+25          I305        ICU                  1
+26          I306        ICU                  0
+27          I307        ICU                  1
+28          I308        ICU                  1
+29          I309        ICU                  0
+30          I310        ICU                  0
+31          R111        General              1
+32          R112        General              0
+33          R113        General              0
+34          R114        General              1
+35          R115        General              0
+36          P211        Private              1
+37          P212        Private              0
+38          P213        Private              1
+39          P214        Private              0
+40          P215        Private              1
+41          I311        ICU                  1
+42          I312        ICU                  0
+43          I313        ICU                  0
+44          I314        ICU                  1
+45          I315        ICU                  1
+46          I316        ICU                  0
+47          R116        General              0
+48          R117        General              1
+49          R118        General              1
+50          R119        General              0
+
+(50 rows affected)
+
+
+Completion time: 2025-06-01T19:34:02.1740218+05:00
